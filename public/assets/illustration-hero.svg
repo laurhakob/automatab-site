@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  
+  
+  <rect width="400" height="300" fill="#f5f4ed"></rect>
+
+  
+  <path d="M 60 220 C 40 180 50 130 90 110 C 130 90 160 120 180 100 C 200 80 210 50 240 60 C 270 70 260 110 280 130 C 300 150 340 140 350 170 C 360 200 330 230 300 240 C 270 250 240 220 210 230 C 180 240 170 270 140 265 C 110 260 80 260 60 220Z" fill="#c96442" opacity="0.15"></path>
+
+  
+  <path d="M 150 80 C 160 60 185 55 200 70 C 215 85 205 110 215 125 C 225 140 250 135 255 155 C 260 175 240 190 220 185 C 200 180 195 160 178 155 C 161 150 140 165 132 150 C 124 135 140 100 150 80Z" fill="#141413" opacity="0.08"></path>
+
+  
+  <path d="M 80 160 C 100 150 120 165 140 155 C 160 145 175 130 195 135" stroke="#c96442" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6"></path>
+  <path d="M 200 180 C 220 170 240 185 260 175 C 280 165 295 150 310 158" stroke="#c96442" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"></path>
+
+  
+  <circle cx="320" cy="90" r="30" fill="#4a6741" opacity="0.12"></circle>
+  <circle cx="70" cy="80" r="20" fill="#4a6741" opacity="0.10"></circle>
+
+  
+  <circle cx="240" cy="220" r="4" fill="#c96442" opacity="0.4"></circle>
+  <circle cx="252" cy="225" r="3" fill="#c96442" opacity="0.3"></circle>
+  <circle cx="248" cy="212" r="2.5" fill="#c96442" opacity="0.3"></circle>
+
+  
+  <line x1="100" y1="250" x2="300" y2="250" stroke="#e8e6dc" stroke-width="1"></line>
+</svg>
